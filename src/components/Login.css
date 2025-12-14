@@ -1,0 +1,53 @@
+.auth-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.auth-form input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.btn-login, .btn-confirmar {
+  background-color: #2980b9;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn-confirmar {
+  background-color: #27ae60; /* Verde para comprar */
+}
+
+.btn-cancel {
+  background-color: transparent;
+  color: #7f8c8d;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.error-msg {
+  color: #e74c3c;
+  font-size: 0.9rem;
+}
+
+.resumen-checkout {
+  background-color: #f9f9f9;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  text-align: left;
+}
